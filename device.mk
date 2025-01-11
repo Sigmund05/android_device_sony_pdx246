@@ -60,6 +60,7 @@ PRODUCT_PACKAGES += \
     init.qcom.rc \
     init.qcom.recovery.rc \
     init.qcom.sh \
+    init.sony.rc \
     init.target.rc \
     ueventd.qcom.rc
 

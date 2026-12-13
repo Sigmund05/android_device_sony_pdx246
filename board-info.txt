@@ -1,0 +1,1 @@
+require board=XQ-ES44|XQ-ES54|XQ-ES72

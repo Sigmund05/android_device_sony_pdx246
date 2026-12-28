@@ -108,5 +108,9 @@ TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
+# Security patch level
+BOOT_SECURITY_PATCH := 2026-10-01
+VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
+
 # Inherit the proprietary files
 include vendor/sony/pdx246/BoardConfigVendor.mk
